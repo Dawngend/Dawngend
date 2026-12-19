@@ -7,7 +7,8 @@
 
 <p align="center">
   <a href="https://dawn-andrei-pamesa.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-0B5FFF?style=for-the-badge" alt="Portfolio"></a>
-  <a href="https://linkedin.com/in/dawn-andrei-pamesa-870689280"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://dawn-andrei-pamesa.vercel.app/Dawn_Andrei_Pamesa_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-0B5FFF?style=for-the-badge" alt="Resume"></a>
+  <a href="https://www.linkedin.com/in/dawn-andrei-pamesa"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:andreipamesa20@gmail.com"><img src="https://img.shields.io/badge/Email-andreipamesa20@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/Based_in-Philippines_·_Open_to_Remote-2E7D32?style=for-the-badge" alt="Location">
 </p>
@@ -20,7 +21,9 @@ Computer Science student (Data Science specialization) at FEU Institute of Techn
 
 Most of my work sits at the layer people skip: quantizing models so they fit real VRAM budgets, isolating vector namespaces so RAG stops leaking context between subjects, and writing async backends that survive concurrency. I care more about latency, data integrity, and hardware limits than about how the UI looks.
 
-Currently a **Machine Learning Intern at FlyRank AI** and **Co-Founder / Lead Backend Engineer at Dzuka Agri**.
+Currently an **AI and Business Innovation Management Trainee at Snowtee** (full-time, remote, since Dec 2026) and **Co-Founder / Lead Backend Engineer at Dzuka Agri**.
+
+Previously a Machine Learning Intern at FlyRank AI (Jul to Sep 2026). My capstone ranked 30,000 content items across 32 clients by decline risk, with a precision@1000 of 0.726 against a 0.542 base rate ([repo](https://github.com/Dawngend/FlyRank-Machine-Learning-Internship)). I was also a paid beta tester for AI coding agents at Bottomless (Agent Duel), Oct to Nov 2026. The winning code became six open-source projects I own in [dawn-projects](https://github.com/Dawngend/dawn-projects), with 658 passing tests across four of them.
 
 **Open to remote and international roles** in data science, ML engineering, and backend architecture.
 
@@ -30,9 +33,9 @@ Currently a **Machine Learning Intern at FlyRank AI** and **Co-Founder / Lead Ba
 
 **[Andy Router](https://github.com/Dawngend/andy-router)** · agent orchestration · [2-minute video](https://github.com/Dawngend/andy-router/blob/main/docs/walkthrough.mp4)
 Routes each coding task to an agent and model, builds on an isolated git branch, has a different model family review it, runs the checks, and merges only small passing work. Anything big or risky stops for a human.
-`Published benchmark from 166 real runs: 50 merged, 99 stopped for review, 17 failed. 220+ offline tests.`
+`Published benchmark from 166 real runs: 50 merged, 99 stopped for review, 17 failed.`
 
-**[ForgeAI](https://github.com/Emran-goat/forgeai)** · AMD Developer Cloud Hackathon · [live demo](https://forgeai-fbda.onrender.com/)
+**[ForgeAI](https://github.com/Dawngend/forgeai)** · AMD Developer Cloud Hackathon
 Automated 7-phase model compression platform for AMD Instinct MI300X GPUs via ROCm: knowledge distillation, pruning, and INT8/FP8 quantization. An Optuna-powered Pareto frontier engine searches the accuracy against latency tradeoff, with an async FastAPI + aiosqlite + WebSockets backend for live cloud benchmarking.
 `Cut VRAM consumption by 60%+ and doubled QPS throughput.`
 
@@ -51,6 +54,12 @@ PII-secure identity integration for a national digital-government superapp. Repl
 Multi-agent agricultural intelligence for smallholder farmers across Africa. I built the backend REST APIs and real-time geospatial ingestion pipelines.
 `Nominated for the We The Peoples Africa Awards.`
 
+**[Andy Trader](https://github.com/Dawngend/andy-trader)** · paper-trading research harness
+Logs each prediction before its outcome, settles it blind, and evaluates walk-forward. Six strategies were scored on about 2,800 settled out-of-sample predictions across eight instruments. None beat the base rate, so the harness found no skill and refuses to trade. Paper trading only, no real money.
+
+**Job Market Pipeline** · [case study](https://dawn-andrei-pamesa.vercel.app/work/job-market-pipeline)
+Unattended daily ingestion pipeline over five public job sources. It keeps every posting it has seen in an append-only store: 10,205 rows first seen Aug 15 to Nov 4 2026, of which only 283 (2.8%) pass the eligibility filter.
+
 ---
 
 ### Stack
@@ -66,7 +75,7 @@ Multi-agent agricultural intelligence for smallholder farmers across Africa. I b
 
 **LLM and RAG** · ChromaDB with metadata filtering, SentenceTransformers, LangChain, multi-agent orchestration, dual-API validation pipelines
 
-**Backend** · FastAPI, Pydantic v2, WebSockets, REST, async Python (`mypy --strict`), Node.js
+**Backend** · FastAPI, Pydantic, WebSockets, REST, async Python (`mypy --strict`), Node.js
 
 **Data and infra** · PostgreSQL/Supabase, SQLite/aiosqlite, Oracle PL/SQL, GCP VMs, Cloudflare Tunnels, Docker, CI/CD
 
@@ -80,10 +89,10 @@ Multi-agent agricultural intelligence for smallholder farmers across Africa. I b
 
 | Credential | Issuer | Year |
 | :--- | :--- | :--- |
-| Data Scientist | DataCamp | 2026 |
-| AWS Certified AI Practitioner | Amazon Web Services | 2026 |
+| [Data Scientist](https://www.datacamp.com/certificate/DS0027661726575) | DataCamp | 2026 |
+| [AWS Certified AI Practitioner](https://www.udacity.com/certificate/e/1cab139c-3263-11f1-bfe9-77859ce8afc1) | AWS (via Udacity) | 2026 |
 | IT Specialist, Python | Certiport (Pearson VUE) | 2026, valid to 2031 |
-| CCNA: Introduction to Networks | Cisco Networking Academy | 2026 |
+| [CCNA: Introduction to Networks](https://www.credly.com/badges/4f07580a-87d9-4846-a15d-fe5a8b4f756e) | Cisco Networking Academy | 2026 |
 | AWS Scholars badges (PartyRock, AI Productivity App) | Amazon Web Services | 2026 |
 
 ---
@@ -94,5 +103,5 @@ Multi-agent agricultural intelligence for smallholder farmers across Africa. I b
 </p>
 
 <p align="center">
-  <sub>Reach me at <a href="mailto:andreipamesa20@gmail.com">andreipamesa20@gmail.com</a> or on <a href="https://linkedin.com/in/dawn-andrei-pamesa-870689280">LinkedIn</a>.</sub>
+  <sub>Reach me at <a href="mailto:andreipamesa20@gmail.com">andreipamesa20@gmail.com</a> or on <a href="https://www.linkedin.com/in/dawn-andrei-pamesa">LinkedIn</a>.</sub>
 </p>
