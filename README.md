@@ -93,6 +93,7 @@ Unattended daily ingestion pipeline over five public job sources. It keeps every
 | [AWS Certified AI Practitioner](https://www.udacity.com/certificate/e/1cab139c-3263-11f1-bfe9-77859ce8afc1) | AWS (via Udacity) | 2026 |
 | IT Specialist, Python | Certiport (Pearson VUE) | 2026, valid to 2031 |
 | [CCNA: Introduction to Networks](https://www.credly.com/badges/4f07580a-87d9-4846-a15d-fe5a8b4f756e) | Cisco Networking Academy | 2026 |
+| [Cisco DevNet Associate Course](https://www.credly.com/badges/94c6e38c-5df4-458e-9d04-21108508c66c) | Cisco Networking Academy | 2026 |
 | AWS Scholars badges (PartyRock, AI Productivity App) | Amazon Web Services | 2026 |
 
 ---
