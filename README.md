@@ -38,7 +38,7 @@ Routes each coding task to an agent and model, builds on an isolated git branch,
 `Published benchmark from 166 real runs: 50 merged, 99 stopped for review, 17 failed.`
 
 **[Andy Trader](https://github.com/Dawngend/andy-trader)** · paper-trading research harness
-Logs each prediction before its outcome, settles it blind, and evaluates walk-forward. Six strategies were scored on about 2,800 settled out-of-sample predictions across eight instruments. None beat the base rate, so the harness found no skill and refuses to trade. Paper trading only, no real money.
+Logs each prediction before its outcome, settles it blind, and evaluates walk-forward. Six strategies were scored on about 2,800 settled out-of-sample predictions across eight instruments. None beat the base rate, so a skill gate keeps them out of the gated paper books. Paper trading only, no real money.
 
 **Job Market Pipeline** · [case study](https://dawn-andrei-pamesa.vercel.app/work/job-market-pipeline)
 Unattended daily ingestion pipeline over five public job sources. It keeps every posting it has seen in an append-only store: 10,205 rows first seen Aug 15 to Nov 4 2026, of which only 283 (2.8%) pass the eligibility filter.
