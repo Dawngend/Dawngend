@@ -1,8 +1,7 @@
 <h1 align="center">Dawn Andrei Pamesa</h1>
 
 <p align="center">
-  <b>Data Scientist · AI/ML Engineer · Backend Systems Architect</b><br>
-  I build GPU-optimized model pipelines and production RAG systems that hold up under real load.
+  <b>Data science student building ML models, data pipelines and Python backends</b>
 </p>
 
 <p align="center">
@@ -23,7 +22,7 @@ Most of my work sits at the layer people skip: quantizing models so they fit rea
 
 Currently an **AI and Business Innovation Management Trainee at Snowtee** (full-time, remote, since Dec 2026) and **Co-Founder / Lead Backend Engineer at Dzuka Agri**.
 
-Previously a Machine Learning Intern at FlyRank AI (Jul to Sep 2026). My capstone ranked 30,000 content items across 32 clients by decline risk, with a precision@1000 of 0.726 against a 0.542 base rate ([repo](https://github.com/Dawngend/FlyRank-Machine-Learning-Internship)). I was also a paid beta tester for AI coding agents at Bottomless (Agent Duel), Oct to Nov 2026. The winning code became six open-source projects I own in [dawn-projects](https://github.com/Dawngend/dawn-projects), with 658 passing tests across four of them.
+Previously a Machine Learning Intern at FlyRank AI (Jul to Sep 2026). My capstone ranked 30,000 content items across 32 clients by decline risk, with a precision@1000 of 0.726 against a 0.542 base rate ([repo](https://github.com/Dawngend/FlyRank-Machine-Learning-Internship)). I was also a paid beta tester for AI coding agents at Bottomless (Agent Duel), Oct to Nov 2026. The winning code became six open-source projects I own in [dawn-projects](https://github.com/Dawngend/dawn-projects), with 701 passing tests across five of them.
 
 **Open to remote and international roles** in data science, ML engineering, and backend architecture.
 
@@ -31,17 +30,26 @@ Previously a Machine Learning Intern at FlyRank AI (Jul to Sep 2026). My capston
 
 ### Featured Work
 
+**[Content Decay Ranking](https://github.com/Dawngend/FlyRank-Machine-Learning-Internship)** · FlyRank internship capstone · [paper](https://flyrank-ml-capstone.vercel.app)
+Picks which 1,000 of 30,000 pages a content team should review first. The random forest reached 0.726 precision against a 0.542 base rate, tested on clients it had not seen.
+
 **[Andy Router](https://github.com/Dawngend/andy-router)** · agent orchestration · [2-minute video](https://github.com/Dawngend/andy-router/blob/main/docs/walkthrough.mp4)
 Routes each coding task to an agent and model, builds on an isolated git branch, has a different model family review it, runs the checks, and merges only small passing work. Anything big or risky stops for a human.
 `Published benchmark from 166 real runs: 50 merged, 99 stopped for review, 17 failed.`
 
-**[ForgeAI](https://github.com/Dawngend/forgeai)** · AMD Developer Cloud Hackathon
-Automated 7-phase model compression platform for AMD Instinct MI300X GPUs via ROCm: knowledge distillation, pruning, and INT8/FP8 quantization. An Optuna-powered Pareto frontier engine searches the accuracy against latency tradeoff, with an async FastAPI + aiosqlite + WebSockets backend for live cloud benchmarking.
-`Cut VRAM consumption by 60%+ and doubled QPS throughput.`
+**[Andy Trader](https://github.com/Dawngend/andy-trader)** · paper-trading research harness
+Logs each prediction before its outcome, settles it blind, and evaluates walk-forward. Six strategies were scored on about 2,800 settled out-of-sample predictions across eight instruments. None beat the base rate, so the harness found no skill and refuses to trade. Paper trading only, no real money.
+
+**Job Market Pipeline** · [case study](https://dawn-andrei-pamesa.vercel.app/work/job-market-pipeline)
+Unattended daily ingestion pipeline over five public job sources. It keeps every posting it has seen in an append-only store: 10,205 rows first seen Aug 15 to Nov 4 2026, of which only 283 (2.8%) pass the eligibility filter.
 
 **[Andy's Hub](https://andyhub.org)** · personal production system
 Stateful RAG academic reviewer with automated subject classification and subject-scoped vector isolation in ChromaDB, so retrieval never bleeds across subjects. Hybrid text and OCR ingestion with local caching, deployed on GCP VMs behind Cloudflare Tunnels.
 `Cut ingestion and retrieval latency by 95%+, running 24/7.`
+
+**[ForgeAI](https://github.com/Dawngend/forgeai)** · AMD Developer Cloud Hackathon
+Automated 7-phase model compression platform for AMD Instinct MI300X GPUs via ROCm: knowledge distillation, pruning, and INT8/FP8 quantization. An Optuna-powered Pareto frontier engine searches the accuracy against latency tradeoff, with an async FastAPI + aiosqlite + WebSockets backend for live cloud benchmarking.
+`Cut VRAM consumption by 60%+ and doubled QPS throughput.`
 
 **[Sophy](https://github.com/Dawngend/Runtime-Terrors-TECHSPRINT)** · ACM Techsprint Hackathon
 Study engine built for low-connectivity regions. Dual-API orchestration pairs Groq/Llama 3.3 for generation with NVIDIA NIM/Qwen 2.5 for JSON structural validation, which removes malformed-output failures rather than retrying past them. Hybrid pdfplumber/pytesseract OCR fallback with disk caching keeps it usable offline.
@@ -53,12 +61,6 @@ PII-secure identity integration for a national digital-government superapp. Repl
 **[Dzuka Agri](https://github.com/asapthugn/dzuka-agri)** · lablab.ai Band of Agents Hackathon · [live app](https://frontend-coral-zeta-57.vercel.app/)
 Multi-agent agricultural intelligence for smallholder farmers across Africa. I built the backend REST APIs and real-time geospatial ingestion pipelines.
 `Nominated for the We The Peoples Africa Awards.`
-
-**[Andy Trader](https://github.com/Dawngend/andy-trader)** · paper-trading research harness
-Logs each prediction before its outcome, settles it blind, and evaluates walk-forward. Six strategies were scored on about 2,800 settled out-of-sample predictions across eight instruments. None beat the base rate, so the harness found no skill and refuses to trade. Paper trading only, no real money.
-
-**Job Market Pipeline** · [case study](https://dawn-andrei-pamesa.vercel.app/work/job-market-pipeline)
-Unattended daily ingestion pipeline over five public job sources. It keeps every posting it has seen in an append-only store: 10,205 rows first seen Aug 15 to Nov 4 2026, of which only 283 (2.8%) pass the eligibility filter.
 
 ---
 
